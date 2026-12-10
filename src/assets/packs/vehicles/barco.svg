@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pennant flag on mast top -->
+  <path d="M98 22 L128 30 L98 38 Z" fill="#FF6B9D" stroke="#A61E4D" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Mast -->
+  <rect x="92" y="20" width="9" height="106" rx="4.5" fill="#B86B35" stroke="#6E3610" stroke-width="3.5"/>
+  <!-- Large main sail (left) -->
+  <path d="M90 36 C56 54 36 86 34 118 L90 118 Z" fill="#FF7B54" stroke="#B83B1D" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M44 102 L90 102" stroke="#FFD43B" stroke-width="7" stroke-linecap="round"/>
+  <!-- Front jib sail (right) -->
+  <path d="M104 44 C132 62 152 88 158 118 L104 118 Z" fill="#FFD43B" stroke="#C28B0A" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 98 L146 98" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Boat hull (iconic curved silhouette) -->
+  <path d="M22 124 L178 124 C172 154 150 172 100 172 C50 172 28 154 22 124 Z" fill="#339AF0" stroke="#1864AB" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hull white deck trim -->
+  <path d="M26 134 L174 134" stroke="#E7F5FF" stroke-width="6" stroke-linecap="round"/>
+  <!-- Portholes -->
+  <circle cx="66" cy="150" r="8" fill="#FFF3BF" stroke="#1864AB" stroke-width="3.5"/>
+  <circle cx="100" cy="152" r="8" fill="#FFF3BF" stroke="#1864AB" stroke-width="3.5"/>
+  <circle cx="134" cy="150" r="8" fill="#FFF3BF" stroke="#1864AB" stroke-width="3.5"/>
+  <!-- Cute smiling face on bow -->
+  <circle cx="154" cy="146" r="4" fill="#2B2D42"/>
+  <circle cx="155.3" cy="144.8" r="1.4" fill="#FFFFFF"/>
+  <!-- Gentle wave accent under hull -->
+  <path d="M36 176 Q58 168 80 176 Q102 184 124 176 Q146 168 166 176" fill="none" stroke="#74C0FC" stroke-width="6" stroke-linecap="round"/>
+</svg>

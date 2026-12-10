@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Pure crisp circle silhouette -->
+  <circle cx="100" cy="100" r="78" fill="#FA5252" stroke="#C92A2A" stroke-width="6"/>
+  <!-- Soft inner shading -->
+  <circle cx="100" cy="104" r="68" fill="#FF6B6B" opacity="0.45"/>
+  <!-- Glossy toy highlight -->
+  <path d="M58 54 A58 58 0 0 1 118 40" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="48" cy="70" r="5" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Cute smiling face inside -->
+  <circle cx="78" cy="96" r="8" fill="#2B2D42"/>
+  <circle cx="80.5" cy="93.5" r="3" fill="#FFFFFF"/>
+  <circle cx="122" cy="96" r="8" fill="#2B2D42"/>
+  <circle cx="124.5" cy="93.5" r="3" fill="#FFFFFF"/>
+  <ellipse cx="64" cy="112" rx="8" ry="5" fill="#FFC9C9" opacity="0.65"/>
+  <ellipse cx="136" cy="112" rx="8" ry="5" fill="#FFC9C9" opacity="0.65"/>
+  <path d="M84 114 Q100 130 116 114" fill="none" stroke="#2B2D42" stroke-width="5" stroke-linecap="round"/>
+</svg>

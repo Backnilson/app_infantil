@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold chunky toy number 2 (pure vector strokes) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer border -->
+    <path d="M52 68 C52 32 104 24 134 42 C156 56 154 86 126 110 L52 166 L152 166" stroke="#5F3DC4" stroke-width="34"/>
+    <!-- Main vibrant purple body -->
+    <path d="M52 68 C52 32 104 24 134 42 C156 56 154 86 126 110 L52 166 L152 166" stroke="#9775FA" stroke-width="24"/>
+    <!-- Glossy toy highlights -->
+    <path d="M58 58 C66 36 106 32 130 46" stroke="#FFFFFF" stroke-width="5.5" opacity="0.55"/>
+    <path d="M78 162 L140 162" stroke="#FFFFFF" stroke-width="5" opacity="0.45"/>
+  </g>
+</svg>

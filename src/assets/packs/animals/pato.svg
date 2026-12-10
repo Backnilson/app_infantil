@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Orange webbed feet (iconic duck silhouette) -->
+  <path d="M78 152 L74 172 L58 176 Q74 182 90 176 L84 152 Z" fill="#FF7B54" stroke="#B8441F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 152 L114 172 L100 176 Q116 182 132 176 L120 152 Z" fill="#FF7B54" stroke="#B8441F" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Plump duck body + upturned tail on left -->
+  <path d="M36 100 C24 102 22 118 32 132 C46 154 74 162 104 160 C138 158 156 138 154 114 C152 98 140 90 128 90 C112 90 102 96 86 98 C66 100 48 86 36 100 Z" fill="#FFD43B" stroke="#C28B0A" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Duck head + cute feather tuft on top -->
+  <path d="M110 34 C112 22 124 22 122 34 C130 26 136 34 128 40" fill="#FFD43B" stroke="#C28B0A" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="122" cy="68" r="34" fill="#FFD43B" stroke="#C28B0A" stroke-width="4"/>
+  <!-- Smooth neck blend -->
+  <ellipse cx="118" cy="96" rx="22" ry="18" fill="#FFD43B"/>
+  <!-- Iconic orange duck bill sticking out right -->
+  <path d="M148 64 C168 62 182 68 182 76 C182 85 166 90 146 86 Z" fill="#FF7B54" stroke="#B8441F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M152 76 Q168 78 178 75" fill="none" stroke="#B8441F" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Wing -->
+  <path d="M62 112 C80 104 110 110 116 126 C118 136 104 146 84 144 C66 142 54 124 62 112 Z" fill="#FCC419" stroke="#C28B0A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Cute eye -->
+  <circle cx="130" cy="62" r="7" fill="#2B2D42"/>
+  <circle cx="132.5" cy="59.5" r="2.6" fill="#FFFFFF"/>
+  <!-- Rosy cheek -->
+  <ellipse cx="122" cy="76" rx="7" ry="4.5" fill="#FF6B9D" opacity="0.5"/>
+  <!-- Highlight -->
+  <path d="M104 48 Q118 40 132 46" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+</svg>

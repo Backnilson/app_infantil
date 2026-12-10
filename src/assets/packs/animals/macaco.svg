@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Curly monkey tail (iconic silhouette) -->
+  <path d="M132 146 C158 148 176 132 178 106 C180 86 168 74 156 78 C146 82 146 94 156 96 C162 98 164 92 162 88" fill="none" stroke="#8C4A1C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M132 146 C158 148 176 132 178 106 C180 86 168 74 156 78 C146 82 146 94 156 96 C162 98 164 92 162 88" fill="none" stroke="#B86B35" stroke-width="4" stroke-linecap="round"/>
+  <!-- Outstretched playful arms -->
+  <path d="M68 118 C48 114 34 102 26 88" fill="none" stroke="#8C4A1C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M68 118 C48 114 34 102 26 88" fill="none" stroke="#B86B35" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="24" cy="86" r="9" fill="#FAD2A7" stroke="#6E3610" stroke-width="3.5"/>
+  <path d="M132 118 C152 114 166 102 174 88" fill="none" stroke="#8C4A1C" stroke-width="16" stroke-linecap="round"/>
+  <path d="M132 118 C152 114 166 102 174 88" fill="none" stroke="#B86B35" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="176" cy="86" r="9" fill="#FAD2A7" stroke="#6E3610" stroke-width="3.5"/>
+  <!-- Body -->
+  <ellipse cx="100" cy="134" rx="36" ry="38" fill="#A65A28" stroke="#6E3610" stroke-width="4"/>
+  <ellipse cx="100" cy="138" rx="22" ry="26" fill="#FAD2A7"/>
+  <!-- Feet -->
+  <ellipse cx="74" cy="172" rx="16" ry="11" fill="#FAD2A7" stroke="#6E3610" stroke-width="4"/>
+  <ellipse cx="126" cy="172" rx="16" ry="11" fill="#FAD2A7" stroke="#6E3610" stroke-width="4"/>
+  <!-- Big round ears sticking out (iconic silhouette) -->
+  <circle cx="48" cy="68" r="18" fill="#A65A28" stroke="#6E3610" stroke-width="4"/>
+  <circle cx="48" cy="68" r="10" fill="#FAD2A7"/>
+  <circle cx="152" cy="68" r="18" fill="#A65A28" stroke="#6E3610" stroke-width="4"/>
+  <circle cx="152" cy="68" r="10" fill="#FAD2A7"/>
+  <!-- Hair tuft on top -->
+  <path d="M94 28 C98 16 110 18 106 30 C114 22 120 30 110 36" fill="#A65A28" stroke="#6E3610" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Head -->
+  <circle cx="100" cy="68" r="40" fill="#A65A28" stroke="#6E3610" stroke-width="4"/>
+  <!-- Heart-shaped tan face mask -->
+  <path d="M100 52 C88 42 68 50 70 68 C71 80 76 86 76 92 C76 102 88 108 100 108 C112 108 124 102 124 92 C124 86 129 80 130 68 C132 50 112 42 100 52 Z" fill="#FAD2A7"/>
+  <!-- Eyes -->
+  <circle cx="86" cy="68" r="6.8" fill="#2B2D42"/>
+  <circle cx="88" cy="65.5" r="2.5" fill="#FFFFFF"/>
+  <circle cx="114" cy="68" r="6.8" fill="#2B2D42"/>
+  <circle cx="116" cy="65.5" r="2.5" fill="#FFFFFF"/>
+  <!-- Cheeks -->
+  <ellipse cx="75" cy="82" rx="6" ry="4" fill="#FF6B9D" opacity="0.5"/>
+  <ellipse cx="125" cy="82" rx="6" ry="4" fill="#FF6B9D" opacity="0.5"/>
+  <!-- Nostrils -->
+  <circle cx="96" cy="80" r="2.2" fill="#6E3610"/>
+  <circle cx="104" cy="80" r="2.2" fill="#6E3610"/>
+  <!-- Big happy grin -->
+  <path d="M84 88 Q100 102 116 88" fill="none" stroke="#6E3610" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

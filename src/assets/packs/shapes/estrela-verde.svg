@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold 5-pointed star silhouette -->
+  <path d="M100 16 L124 68 L182 75 L139 114 L151 172 L100 144 L49 172 L61 114 L18 75 L76 68 Z" fill="#51CF66" stroke="#2B8A3E" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Inner soft glow -->
+  <path d="M100 34 L118 74 L162 80 L129 110 L138 154 L100 132 L62 154 L71 110 L38 80 L82 74 Z" fill="#69DB7C" opacity="0.5"/>
+  <!-- Glossy highlight -->
+  <path d="M92 42 L82 64" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <!-- Cute smiling face inside -->
+  <circle cx="84" cy="100" r="7" fill="#2B2D42"/>
+  <circle cx="86" cy="97.8" r="2.6" fill="#FFFFFF"/>
+  <circle cx="116" cy="100" r="7" fill="#2B2D42"/>
+  <circle cx="118" cy="97.8" r="2.6" fill="#FFFFFF"/>
+  <ellipse cx="72" cy="112" rx="6.5" ry="4" fill="#FF6B9D" opacity="0.5"/>
+  <ellipse cx="128" cy="112" rx="6.5" ry="4" fill="#FF6B9D" opacity="0.5"/>
+  <path d="M88 114 Q100 126 112 114" fill="none" stroke="#2B2D42" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

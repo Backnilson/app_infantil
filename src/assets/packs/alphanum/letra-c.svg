@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold chunky toy letter C (pure vector strokes) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer border -->
+    <path d="M148 54 C126 24 64 24 48 76 C34 122 54 170 108 170 C130 170 144 160 152 146" stroke="#2B8A3E" stroke-width="36"/>
+    <!-- Main vibrant green body -->
+    <path d="M148 54 C126 24 64 24 48 76 C34 122 54 170 108 170 C130 170 144 160 152 146" stroke="#51CF66" stroke-width="26"/>
+    <!-- Glossy toy highlight -->
+    <path d="M134 42 C110 26 68 34 54 74 C48 92 48 110 52 126" stroke="#FFFFFF" stroke-width="6" opacity="0.55"/>
+  </g>
+</svg>

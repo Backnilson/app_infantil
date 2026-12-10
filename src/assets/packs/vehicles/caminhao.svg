@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Exhaust stack behind cab (iconic truck detail) -->
+  <path d="M116 112 L116 54 C116 44 126 42 130 48" fill="none" stroke="#868E96" stroke-width="9" stroke-linecap="round"/>
+  <path d="M116 112 L116 54 C116 44 126 42 130 48" fill="none" stroke="#495057" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <!-- Tall cargo box on left -->
+  <rect x="18" y="48" width="96" height="84" rx="12" fill="#51CF66" stroke="#2B8A3E" stroke-width="4"/>
+  <!-- Cargo box decorative ribs -->
+  <line x1="42" y1="62" x2="42" y2="118" stroke="#2F9E44" stroke-width="5" stroke-linecap="round"/>
+  <line x1="66" y1="62" x2="66" y2="118" stroke="#2F9E44" stroke-width="5" stroke-linecap="round"/>
+  <line x1="90" y1="62" x2="90" y2="118" stroke="#2F9E44" stroke-width="5" stroke-linecap="round"/>
+  <!-- Yellow roof stripe on cargo -->
+  <rect x="20" y="52" width="92" height="10" rx="5" fill="#B2F2BB" opacity="0.7"/>
+  <!-- Stepped front cab on right -->
+  <path d="M118 76 L154 76 C164 76 170 84 174 102 L182 108 C186 112 186 124 186 134 L186 144 L118 144 Z" fill="#FF7B54" stroke="#B83B1D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cab windshield -->
+  <path d="M128 84 L152 84 C159 84 164 90 167 104 L128 104 Z" fill="#A5D8FF" stroke="#B83B1D" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Cute eye in cab -->
+  <circle cx="152" cy="96" r="4.8" fill="#2B2D42"/>
+  <circle cx="153.6" cy="94.2" r="1.7" fill="#FFFFFF"/>
+  <!-- Chassis beam -->
+  <rect x="16" y="132" width="170" height="16" rx="6" fill="#495057" stroke="#212529" stroke-width="3.5"/>
+  <!-- Front headlight -->
+  <circle cx="180" cy="122" r="6.5" fill="#FFD43B" stroke="#B83B1D" stroke-width="3"/>
+  <!-- Big chunky truck wheels -->
+  <circle cx="52" cy="148" r="24" fill="#343A40" stroke="#1A1D20" stroke-width="4"/>
+  <circle cx="52" cy="148" r="12" fill="#E9ECEF" stroke="#495057" stroke-width="3"/>
+  <circle cx="52" cy="148" r="4.5" fill="#51CF66"/>
+  <circle cx="148" cy="148" r="24" fill="#343A40" stroke="#1A1D20" stroke-width="4"/>
+  <circle cx="148" cy="148" r="12" fill="#E9ECEF" stroke="#495057" stroke-width="3"/>
+  <circle cx="148" cy="148" r="4.5" fill="#FF7B54"/>
+</svg>

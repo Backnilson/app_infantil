@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold chunky toy letter B (pure vector strokes, transparent inner loops) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer border -->
+    <path d="M56 32 L56 168 M56 32 L106 32 C142 32 142 96 106 96 L56 96 M56 96 L114 96 C156 96 156 168 114 168 L56 168" stroke="#1864AB" stroke-width="32"/>
+    <!-- Main vibrant blue body -->
+    <path d="M56 32 L56 168 M56 32 L106 32 C142 32 142 96 106 96 L56 96 M56 96 L114 96 C156 96 156 168 114 168 L56 168" stroke="#339AF0" stroke-width="22"/>
+    <!-- Glossy toy highlights -->
+    <path d="M52 44 L52 152" stroke="#FFFFFF" stroke-width="5.5" opacity="0.55"/>
+    <path d="M84 28 L108 28 C124 28 132 40 132 54" stroke="#FFFFFF" stroke-width="5" opacity="0.5"/>
+    <path d="M124 102 C138 108 144 122 142 138" stroke="#FFFFFF" stroke-width="5" opacity="0.5"/>
+  </g>
+</svg>

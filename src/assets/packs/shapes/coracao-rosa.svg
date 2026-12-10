@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Plump iconic heart silhouette -->
+  <path d="M100 176 C100 176 22 126 22 72 C22 42 46 24 72 24 C86 24 96 32 100 42 C104 32 114 24 128 24 C154 24 178 42 178 72 C178 126 100 176 100 176 Z" fill="#FF6B9D" stroke="#C2255C" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Soft inner shading -->
+  <path d="M100 162 C100 162 34 118 34 74 C34 50 52 36 72 36 C86 36 96 46 100 56 C104 46 114 36 128 36 C148 36 166 50 166 74 C166 118 100 162 100 162 Z" fill="#FF87B2" opacity="0.45"/>
+  <!-- Glossy highlights -->
+  <path d="M48 54 A24 24 0 0 1 72 40" fill="none" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="42" cy="68" r="4.5" fill="#FFFFFF" opacity="0.65"/>
+  <!-- Cute smiling face inside -->
+  <circle cx="78" cy="92" r="7.5" fill="#2B2D42"/>
+  <circle cx="80.2" cy="89.8" r="2.8" fill="#FFFFFF"/>
+  <circle cx="122" cy="92" r="7.5" fill="#2B2D42"/>
+  <circle cx="124.2" cy="89.8" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="64" cy="106" rx="7.5" ry="4.5" fill="#FFD6E5" opacity="0.65"/>
+  <ellipse cx="136" cy="106" rx="7.5" ry="4.5" fill="#FFD6E5" opacity="0.65"/>
+  <path d="M84 108 Q100 124 116 108" fill="none" stroke="#2B2D42" stroke-width="4.8" stroke-linecap="round"/>
+</svg>

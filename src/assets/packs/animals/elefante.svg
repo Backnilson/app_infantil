@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Tiny tail on left -->
+  <path d="M36 126 C24 130 20 142 26 150" fill="none" stroke="#5C7CFA" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="26" cy="152" r="5" fill="#4263EB"/>
+  <!-- Back legs -->
+  <rect x="46" y="136" width="24" height="40" rx="10" fill="#748FFC" stroke="#364FC7" stroke-width="4"/>
+  <rect x="104" y="136" width="24" height="40" rx="10" fill="#748FFC" stroke="#364FC7" stroke-width="4"/>
+  <!-- Plump body -->
+  <ellipse cx="86" cy="116" rx="52" ry="42" fill="#91A7FF" stroke="#364FC7" stroke-width="4"/>
+  <!-- Front legs -->
+  <rect x="54" y="138" width="25" height="42" rx="11" fill="#91A7FF" stroke="#364FC7" stroke-width="4"/>
+  <rect x="96" y="138" width="25" height="42" rx="11" fill="#91A7FF" stroke="#364FC7" stroke-width="4"/>
+  <!-- Cute toenails -->
+  <path d="M59 178 A4 4 0 0 1 67 178 M69 178 A4 4 0 0 1 77 178" fill="#E7F5FF" stroke="#364FC7" stroke-width="2"/>
+  <path d="M101 178 A4 4 0 0 1 109 178 M111 178 A4 4 0 0 1 119 178" fill="#E7F5FF" stroke="#364FC7" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="128" cy="78" r="36" fill="#91A7FF" stroke="#364FC7" stroke-width="4"/>
+  <!-- Iconic curved trunk lifting up -->
+  <path d="M150 78 C172 80 184 94 182 114 C180 128 168 134 160 128 C154 123 158 114 164 114 C168 114 170 108 168 102 C164 94 154 94 146 98 Z" fill="#91A7FF" stroke="#364FC7" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cute little tusk -->
+  <path d="M144 98 C150 104 156 105 160 102 C154 110 144 110 138 102 Z" fill="#FFFFFF" stroke="#364FC7" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Huge iconic elephant ear -->
+  <path d="M108 58 C84 36 52 46 48 76 C44 106 72 124 96 112 C110 104 114 82 108 58 Z" fill="#748FFC" stroke="#364FC7" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 66 C84 52 64 60 62 78 C60 96 76 108 92 100 Z" fill="#FFA8C5"/>
+  <!-- Eye -->
+  <circle cx="136" cy="72" r="6.5" fill="#2B2D42"/>
+  <circle cx="138" cy="69.5" r="2.4" fill="#FFFFFF"/>
+  <!-- Cheek -->
+  <ellipse cx="128" cy="86" rx="6.5" ry="4" fill="#FF6B9D" opacity="0.5"/>
+  <!-- Smile -->
+  <path d="M132 96 Q140 101 146 96" fill="none" stroke="#364FC7" stroke-width="3" stroke-linecap="round"/>
+  <!-- Highlight -->
+  <path d="M72 86 Q88 78 104 84" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+</svg>

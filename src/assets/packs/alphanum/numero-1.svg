@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold chunky toy number 1 (flag + stem + flat base for clear silhouette) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer border -->
+    <path d="M64 64 L104 32 L104 168 M60 168 L146 168" stroke="#C28B0A" stroke-width="34"/>
+    <!-- Main vibrant yellow body -->
+    <path d="M64 64 L104 32 L104 168 M60 168 L146 168" stroke="#FFD43B" stroke-width="24"/>
+    <!-- Glossy toy highlights -->
+    <path d="M70 54 L98 32" stroke="#FFFFFF" stroke-width="5.5" opacity="0.6"/>
+    <path d="M99 48 L99 148" stroke="#FFFFFF" stroke-width="6" opacity="0.55"/>
+  </g>
+</svg>

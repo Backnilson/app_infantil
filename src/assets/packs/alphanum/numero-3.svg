@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Bold chunky toy number 3 (pure vector strokes) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer border -->
+    <path d="M58 52 C74 28 134 26 144 58 C150 78 130 96 96 98 C134 100 154 120 146 146 C136 174 72 174 54 148" stroke="#C2255C" stroke-width="34"/>
+    <!-- Main vibrant pink body -->
+    <path d="M58 52 C74 28 134 26 144 58 C150 78 130 96 96 98 C134 100 154 120 146 146 C136 174 72 174 54 148" stroke="#FF6B9D" stroke-width="24"/>
+    <!-- Glossy toy highlights -->
+    <path d="M68 44 C88 30 126 32 138 52" stroke="#FFFFFF" stroke-width="5.5" opacity="0.55"/>
+    <path d="M132 114 C144 124 144 140 134 152" stroke="#FFFFFF" stroke-width="5.5" opacity="0.5"/>
+  </g>
+</svg>
