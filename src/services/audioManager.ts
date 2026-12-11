@@ -9,6 +9,7 @@ interface WindowWithWebkitAudio extends Window {
 class AudioManager {
   private audioCtx: AudioContext | null = null;
   private unlocked = false;
+  private sfxEnabled = true;
 
   private activePromptCleanup: (() => void) | null = null;
   private activePartyCleanup: (() => void) | null = null;
@@ -123,6 +124,14 @@ class AudioManager {
       return false;
     }
     return !this.audioCtx || this.audioCtx.state === 'running';
+  }
+
+  public setSfxEnabled(enabled: boolean): void {
+    this.sfxEnabled = enabled;
+  }
+
+  public isSfxEnabled(): boolean {
+    return this.sfxEnabled;
   }
 
   private stopItemPrompt(): void {
@@ -402,6 +411,8 @@ class AudioManager {
   }
 
   public playSfx(type: SfxType): void {
+    if (!this.sfxEnabled) return;
+
     const ctx = this.ensureAudioContext();
     if (!ctx) return;
 

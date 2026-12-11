@@ -307,7 +307,15 @@ export function RewardScreen({ pack, onReplay, onHome }: RewardScreenProps) {
 
       {/* Stage */}
       <main className="relative z-0 flex-1 min-h-0 w-full max-w-[920px] mx-auto px-3 sm:px-6 py-2 flex items-center justify-center">
-        <div className="w-full h-full min-h-0 bg-surface/90 rounded-lg sm:rounded-xl border-2 border-surface shadow-lg p-2 sm:p-4 grid grid-cols-3 gap-2 sm:gap-4 items-center">
+        <div
+          className={`w-full h-full min-h-0 bg-surface/90 rounded-lg sm:rounded-xl border-2 border-surface shadow-lg p-2 sm:p-4 grid ${
+            dancers.length === 1
+              ? 'grid-cols-1'
+              : dancers.length === 2
+                ? 'grid-cols-2'
+                : 'grid-cols-3'
+          } gap-2 sm:gap-4 items-center`}
+        >
           {dancers.map((item, i) => (
             <div
               key={item.id}

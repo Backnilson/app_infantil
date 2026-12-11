@@ -193,11 +193,20 @@ export function HubScreen({
                     ].join(' ')}
                   >
                     <div className="w-full flex-1 min-h-0 rounded-sm sm:rounded-md bg-surface p-2 sm:p-3 flex items-center justify-center shadow-inner overflow-hidden">
-                      <ItemMedia
-                        src={pack.coverImage}
-                        alt={pack.name}
-                        className="max-h-full max-w-full object-contain transition-transform duration-state-change group-hover:scale-105"
-                      />
+                      {pack.coverImage ? (
+                        <ItemMedia
+                          src={pack.coverImage}
+                          alt={pack.name}
+                          className="max-h-full max-w-full object-contain transition-transform duration-state-change group-hover:scale-105"
+                        />
+                      ) : (
+                        <span
+                          className="material-symbols-outlined icon-filled text-5xl sm:text-6xl text-primary transition-transform duration-state-change group-hover:scale-105"
+                          aria-hidden="true"
+                        >
+                          {pack.icon || 'photo_library'}
+                        </span>
+                      )}
                     </div>
                     <div className="shrink-0 mt-2 sm:mt-3 w-full rounded-full bg-surface px-2 py-1 sm:px-3.5 sm:py-1.5 text-center shadow-sm flex items-center justify-center">
                       <span className="block font-display font-bold text-xs sm:text-base lg:text-lg leading-tight whitespace-normal text-center text-on-surface">
@@ -226,11 +235,20 @@ export function HubScreen({
                     ].join(' ')}
                   >
                     <div className="w-full flex-1 min-h-0 rounded-sm sm:rounded-md bg-surface p-2 sm:p-3 landscape:p-1.5 flex items-center justify-center shadow-inner overflow-hidden">
-                      <ItemMedia
-                        src={pack.coverImage}
-                        alt={pack.name}
-                        className="max-h-full max-w-full object-contain transition-transform duration-state-change group-hover:scale-105"
-                      />
+                      {pack.coverImage ? (
+                        <ItemMedia
+                          src={pack.coverImage}
+                          alt={pack.name}
+                          className="max-h-full max-w-full object-contain transition-transform duration-state-change group-hover:scale-105"
+                        />
+                      ) : (
+                        <span
+                          className="material-symbols-outlined icon-filled text-5xl sm:text-6xl text-primary transition-transform duration-state-change group-hover:scale-105"
+                          aria-hidden="true"
+                        >
+                          {pack.icon || 'photo_library'}
+                        </span>
+                      )}
                     </div>
                     <div className="shrink-0 mt-2 sm:mt-3.5 landscape:mt-1.5 w-full rounded-full bg-surface px-2 py-1 sm:px-3.5 sm:py-2 max-lg:landscape:px-1.5 max-lg:landscape:py-1 text-center shadow-sm flex items-center justify-center">
                       <span className="block font-display font-bold text-sm sm:text-lg lg:text-xl max-lg:landscape:text-[11px] leading-tight whitespace-normal text-center text-on-surface">

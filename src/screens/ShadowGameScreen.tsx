@@ -350,7 +350,12 @@ export function ShadowGameScreen({ pack, onHome, onComplete }: ShadowGameScreenP
   };
 
   const dragItem = drag && tray ? tray.pieces.find((p) => p.id === drag.itemId) : null;
-  const shadowCols = tray && tray.shadows.length === 2 ? 'grid-cols-2' : 'grid-cols-3';
+  const shadowCols =
+    tray && tray.shadows.length === 1
+      ? 'grid-cols-1 max-w-xs w-full mx-auto'
+      : tray && tray.shadows.length === 2
+        ? 'grid-cols-2'
+        : 'grid-cols-3';
 
   return (
     <div
