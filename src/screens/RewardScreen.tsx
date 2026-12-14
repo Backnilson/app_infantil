@@ -80,7 +80,7 @@ export function RewardScreen({ pack, onReplay, onHome }: RewardScreenProps) {
   const [poppedIds, setPoppedIds] = useState<Set<number>>(new Set());
   const [hiddenIds, setHiddenIds] = useState<Set<number>>(new Set());
 
-  const startedRef = useRef(false);
+  const sessionLoggedRef = useRef(false);
   const timersRef = useRef<number[]>([]);
   const isMountedRef = useRef(true);
 
@@ -112,27 +112,23 @@ export function RewardScreen({ pack, onReplay, onHome }: RewardScreenProps) {
     [],
   );
 
-  // Load dancers + start party once (StrictMode-safe)
+  // Load dancers + start party (log partySession only once even under React StrictMode)
   useEffect(() => {
     isMountedRef.current = true;
-    if (startedRef.current) {
-      return () => {
-        isMountedRef.current = false;
-      };
-    }
-    startedRef.current = true;
-
     let cancelled = false;
 
     async function startParty() {
-      try {
-        await db.partySessions.put({
-          id: createId(),
-          packId: pack.id,
-          timestamp: Date.now(),
-        });
-      } catch {
-        // stats are best-effort
+      if (!sessionLoggedRef.current) {
+        sessionLoggedRef.current = true;
+        try {
+          await db.partySessions.put({
+            id: createId(),
+            packId: pack.id,
+            timestamp: Date.now(),
+          });
+        } catch {
+          // stats are best-effort
+        }
       }
 
       try {

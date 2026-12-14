@@ -7,31 +7,35 @@ const LETTER_COLORS = [
 ];
 
 export function BouncingWord({ word }: { word: string }) {
-  const letters = Array.from(word.toUpperCase());
+  const words = word.trim().toUpperCase().split(/\s+/).filter(Boolean);
+  let charIndex = 0;
 
   return (
     <div
       aria-hidden="true"
       className="pointer-events-none absolute inset-x-1 bottom-1 sm:bottom-3 z-10 flex justify-center"
     >
-      <div className="max-w-full bg-surface border-2 border-joy-green shadow-lg rounded-full px-3 sm:px-5 py-1 sm:py-1.5 overflow-hidden">
+      <div className="max-w-full bg-surface border-2 border-joy-green shadow-lg rounded-2xl sm:rounded-full px-2.5 sm:px-5 pt-1.5 pb-1 sm:pt-2 sm:pb-1.5">
         <span
-          className="font-display font-bold whitespace-nowrap block"
-          style={{ fontSize: 'clamp(0.9rem, 3.2vw, 2rem)', lineHeight: 1.2 }}
+          className="font-display font-bold flex flex-wrap items-center justify-center gap-x-[0.3em] leading-tight text-center"
+          style={{ fontSize: 'clamp(0.7rem, 2.8vw, 1.85rem)' }}
         >
-          {letters.map((ch, i) =>
-            ch === ' ' ? (
-              <span key={i}>&nbsp;</span>
-            ) : (
-              <span
-                key={i}
-                className={`animate-letter-bounce ${LETTER_COLORS[i % LETTER_COLORS.length]}`}
-                style={{ animationDelay: `${i * 65}ms` }}
-              >
-                {ch}
-              </span>
-            )
-          )}
+          {words.map((token, wIdx) => (
+            <span key={wIdx} className="inline-flex whitespace-nowrap">
+              {Array.from(token).map((ch) => {
+                const idx = charIndex++;
+                return (
+                  <span
+                    key={idx}
+                    className={`animate-letter-bounce ${LETTER_COLORS[idx % LETTER_COLORS.length]}`}
+                    style={{ animationDelay: `${idx * 65}ms` }}
+                  >
+                    {ch}
+                  </span>
+                );
+              })}
+            </span>
+          ))}
         </span>
       </div>
     </div>

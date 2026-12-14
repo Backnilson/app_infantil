@@ -25,7 +25,9 @@ export function ItemMedia({
       ? typeof src === 'string'
         ? 'brightness-0 opacity-75'
         : 'rounded-2xl brightness-[0.18] contrast-125 blur-[1.5px]'
-      : '',
+      : typeof src !== 'string'
+        ? 'rounded-xl'
+        : '',
     className,
   ]
     .filter(Boolean)
